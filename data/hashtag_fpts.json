@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-11-30T11:29:44.842Z",
+ "computedAt": "2026-11-30T11:39:49.486Z",
  "scoring": "FGM2 FGA-1 FTM1 FTA-1 3PM1 REB1 AST2 STL4 BLK4 TO-2 PTS1",
  "players": [
   {
@@ -1345,7 +1345,7 @@
   {
    "rank": 91,
    "name": "Amen Thompson",
-   "pos": "PG,SG",
+   "pos": "PG,SG,SF",
    "gp": 19,
    "mpg": 32.4,
    "fgm": 6.5,
@@ -1765,7 +1765,7 @@
   {
    "rank": 103,
    "name": "Ajay Mitchell",
-   "pos": "PG,SG",
+   "pos": "PG,SG,SF",
    "gp": 18,
    "mpg": 28.5,
    "fgm": 6.9,
