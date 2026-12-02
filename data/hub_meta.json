@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-02T07:30:00Z",
- "generatedAt": "2026-12-02T04:51:21.492572+00:00",
- "updatedLabel": "Wed Dec 2, 2026, 05:51 CET",
- "alert": "UNFINISHED: LAC at PHX, UTA at GSW, MIN at POR not final at 05:51 CET (estimated end 08:00 CET), so Tue 1's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-02T05:01:26.074158+00:00",
+ "updatedLabel": "Wed Dec 2, 2026, 06:01 CET",
+ "alert": "UNFINISHED: UTA at GSW, MIN at POR not final at 06:01 CET (estimated end 08:00 CET), so Tue 1's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 411 - 303. Projected final: Claude 1133-986, Hashtag 1120-967, ESPN 1082-991. Win chance 91%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 411 - 319. Projected final: Claude 1133-1003, Hashtag 1120-983, ESPN 1082-1007. Win chance 88%.",
  "week": 7,
  "adds": "Adds: 1 of 5 used this week (4 left; limit = 5/7 per game day, 7 game days)."
 }
