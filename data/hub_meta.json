@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-03T07:00:00Z",
- "generatedAt": "2026-12-03T01:01:30.263757+00:00",
- "updatedLabel": "Thu Dec 3, 2026, 02:01 CET",
- "alert": "UNFINISHED: DEN at PHI, MEM at DET, CHA at BOS, BKN at OKC, IND at ATL, LAL at NOP, NYK at MIL, ORL at DAL, TOR at SAS, SAC at PHX, MIN at LAC not final at 02:01 CET (estimated end 07:30 CET), so Wed 2's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-03T01:11:34.115041+00:00",
+ "updatedLabel": "Thu Dec 3, 2026, 02:11 CET",
+ "alert": "UNFINISHED: DEN at PHI, MEM at DET, CHA at BOS, BKN at OKC, IND at ATL, LAL at NOP, NYK at MIL, ORL at DAL, TOR at SAS, SAC at PHX, MIN at LAC not final at 02:11 CET (estimated end 07:30 CET), so Wed 2's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 415 - 343. Projected final: Claude 818-846, Hashtag 797-824, ESPN 766-855. Win chance 29%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 417 - 350. Projected final: Claude 819-851, Hashtag 799-831, ESPN 768-862. Win chance 27%.",
  "week": 7,
  "adds": "Adds: 1 of 5 used this week (4 left; limit = 5/7 per game day, 7 game days)."
 }
