@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-04T06:30:00Z",
- "generatedAt": "2026-12-04T04:15:22.971131+00:00",
- "updatedLabel": "Fri Dec 4, 2026, 05:15 CET",
- "alert": "UNFINISHED: UTA at POR not final at 05:15 CET (estimated end 07:00 CET), so Thu 3's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-04T04:25:27.361223+00:00",
+ "updatedLabel": "Fri Dec 4, 2026, 05:25 CET",
+ "alert": "UNFINISHED: UTA at POR not final at 05:25 CET (estimated end 07:00 CET), so Thu 3's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 773 - 790. Projected final: Claude 1031-1154, Hashtag 1010-1138, ESPN 1005-1151. Win chance 5%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 771 - 791. Projected final: Claude 1029-1155, Hashtag 1008-1138, ESPN 1003-1152. Win chance 4%.",
  "week": 7,
  "adds": "Adds: 2 of 5 used this week (3 left; limit = 5/7 per game day, 7 game days)."
 }
