@@ -1,26 +1,26 @@
 {
- "computedAt": "2026-12-05T05:58:16.912Z",
+ "computedAt": "2026-12-05T06:08:20.809Z",
  "scoring": "FGM2 FGA-1 FTM1 FTA-1 3PM1 REB1 AST2 STL4 BLK4 TO-2 PTS1",
  "players": [
   {
    "rank": 1,
    "name": "Victor Wembanyama",
    "pos": "C",
-   "gp": 21,
-   "mpg": 31,
-   "fgm": 11.5,
+   "gp": 22,
+   "mpg": 31.2,
+   "fgm": 11.6,
    "fga": 21.4,
-   "ftm": 5.9,
-   "fta": 7.6,
+   "ftm": 6.1,
+   "fta": 7.8,
    "tpm": 2.1,
-   "pts": 31,
-   "reb": 12.5,
-   "ast": 3.2,
+   "pts": 31.4,
+   "reb": 12.2,
+   "ast": 3.1,
    "stl": 1.5,
-   "blk": 3.8,
+   "blk": 3.7,
    "to": 2.1,
-   "hashtagCatTotal": 18.18,
-   "fptsPerGame": 68.9
+   "hashtagCatTotal": 18.17,
+   "fptsPerGame": 68.6
   },
   {
    "rank": 2,
@@ -79,7 +79,7 @@
    "stl": 0.9,
    "blk": 1.2,
    "to": 3.2,
-   "hashtagCatTotal": 9.52,
+   "hashtagCatTotal": 9.51,
    "fptsPerGame": 54.6
   },
   {
@@ -103,6 +103,26 @@
    "fptsPerGame": 51.6
   },
   {
+   "rank": 5,
+   "name": "Cooper Flagg",
+   "pos": "SG,SF,PF",
+   "gp": 21,
+   "mpg": 34.3,
+   "fgm": 8.6,
+   "fga": 18.1,
+   "ftm": 6.5,
+   "fta": 7.5,
+   "tpm": 1.6,
+   "pts": 25.2,
+   "reb": 6.5,
+   "ast": 6.9,
+   "stl": 2.1,
+   "blk": 1,
+   "to": 3.1,
+   "hashtagCatTotal": 10.71,
+   "fptsPerGame": 51.4
+  },
+  {
    "rank": 6,
    "name": "1",
    "pos": "PG",
@@ -121,26 +141,6 @@
    "to": 2.2,
    "hashtagCatTotal": 8.9,
    "fptsPerGame": 51.2
-  },
-  {
-   "rank": 6,
-   "name": "Cooper Flagg",
-   "pos": "SG,SF,PF",
-   "gp": 20,
-   "mpg": 34,
-   "fgm": 8.4,
-   "fga": 17.8,
-   "ftm": 6.4,
-   "fta": 7.4,
-   "tpm": 1.6,
-   "pts": 24.6,
-   "reb": 6.5,
-   "ast": 6.9,
-   "stl": 2.2,
-   "blk": 1,
-   "to": 3.1,
-   "hashtagCatTotal": 10.41,
-   "fptsPerGame": 51.1
   },
   {
    "rank": 15,
@@ -183,7 +183,7 @@
    "fptsPerGame": 48.7
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "Jamal Murray",
    "pos": "PG",
    "gp": 19,
@@ -199,7 +199,7 @@
    "stl": 1.3,
    "blk": 0.9,
    "to": 2.4,
-   "hashtagCatTotal": 10.58,
+   "hashtagCatTotal": 10.57,
    "fptsPerGame": 48.3
   },
   {
@@ -219,7 +219,7 @@
    "stl": 0.9,
    "blk": 0.9,
    "to": 2.6,
-   "hashtagCatTotal": 6.43,
+   "hashtagCatTotal": 6.42,
    "fptsPerGame": 48.3
   },
   {
@@ -259,7 +259,7 @@
    "stl": 1,
    "blk": 0.9,
    "to": 3,
-   "hashtagCatTotal": 8.14,
+   "hashtagCatTotal": 8.13,
    "fptsPerGame": 46.9
   },
   {
@@ -359,7 +359,7 @@
    "stl": 1,
    "blk": 0,
    "to": 4,
-   "hashtagCatTotal": 5.92,
+   "hashtagCatTotal": 5.9,
    "fptsPerGame": 45
   },
   {
@@ -379,7 +379,7 @@
    "stl": 1,
    "blk": 0.6,
    "to": 3.3,
-   "hashtagCatTotal": 6.32,
+   "hashtagCatTotal": 6.33,
    "fptsPerGame": 44.9
   },
   {
@@ -419,7 +419,7 @@
    "stl": 0.9,
    "blk": 0.1,
    "to": 1.7,
-   "hashtagCatTotal": 11.14,
+   "hashtagCatTotal": 11.12,
    "fptsPerGame": 44.1
   },
   {
@@ -459,7 +459,7 @@
    "stl": 1.3,
    "blk": 0.4,
    "to": 2,
-   "hashtagCatTotal": 7,
+   "hashtagCatTotal": 6.99,
    "fptsPerGame": 42.5
   },
   {
@@ -483,7 +483,7 @@
    "fptsPerGame": 42.5
   },
   {
-   "rank": 44,
+   "rank": 43,
    "name": "Deni Avdija",
    "pos": "SG,SF,PF",
    "gp": 20,
@@ -543,7 +543,7 @@
    "fptsPerGame": 41.6
   },
   {
-   "rank": 29,
+   "rank": 30,
    "name": "LeBron James",
    "pos": "SF,PF",
    "gp": 18,
@@ -559,7 +559,7 @@
    "stl": 1.1,
    "blk": 0.6,
    "to": 2.3,
-   "hashtagCatTotal": 5,
+   "hashtagCatTotal": 4.99,
    "fptsPerGame": 41.5
   },
   {
@@ -579,7 +579,7 @@
    "stl": 0.9,
    "blk": 0.5,
    "to": 3.3,
-   "hashtagCatTotal": 4.64,
+   "hashtagCatTotal": 4.63,
    "fptsPerGame": 41.5
   },
   {
@@ -599,7 +599,7 @@
    "stl": 1.3,
    "blk": 0.6,
    "to": 2.7,
-   "hashtagCatTotal": 4.97,
+   "hashtagCatTotal": 4.96,
    "fptsPerGame": 40.9
   },
   {
@@ -619,11 +619,11 @@
    "stl": 0.8,
    "blk": 0.3,
    "to": 2,
-   "hashtagCatTotal": 2.58,
+   "hashtagCatTotal": 2.57,
    "fptsPerGame": 39.1
   },
   {
-   "rank": 43,
+   "rank": 42,
    "name": "Dyson Daniels",
    "pos": "SG,SF",
    "gp": 22,
@@ -723,26 +723,6 @@
    "fptsPerGame": 37.9
   },
   {
-   "rank": 38,
-   "name": "Kyrie Irving",
-   "pos": "PG,SG",
-   "gp": 17,
-   "mpg": 31.2,
-   "fgm": 7.3,
-   "fga": 16.8,
-   "ftm": 3.1,
-   "fta": 3.5,
-   "tpm": 2.9,
-   "pts": 20.5,
-   "reb": 3.7,
-   "ast": 4.8,
-   "stl": 1.2,
-   "blk": 0.5,
-   "to": 1.5,
-   "hashtagCatTotal": 4.33,
-   "fptsPerGame": 37.9
-  },
-  {
    "rank": 8,
    "name": "Kawhi Leonard",
    "pos": "SG,SF,PF",
@@ -763,7 +743,7 @@
    "fptsPerGame": 37.5
   },
   {
-   "rank": 30,
+   "rank": 29,
    "name": "Joel Embiid",
    "pos": "C",
    "gp": 17,
@@ -779,28 +759,28 @@
    "stl": 1,
    "blk": 1.1,
    "to": 2.8,
-   "hashtagCatTotal": 4.99,
+   "hashtagCatTotal": 5,
    "fptsPerGame": 37.3
   },
   {
-   "rank": 49,
-   "name": "Stephon Castle",
+   "rank": 46,
+   "name": "Kyrie Irving",
    "pos": "PG,SG",
-   "gp": 22,
-   "mpg": 30.8,
-   "fgm": 6.4,
-   "fga": 14.5,
-   "ftm": 2.3,
-   "fta": 2.8,
-   "tpm": 2.5,
-   "pts": 17.6,
-   "reb": 5.5,
-   "ast": 6.6,
-   "stl": 1,
+   "gp": 18,
+   "mpg": 31.2,
+   "fgm": 7.2,
+   "fga": 16.9,
+   "ftm": 3,
+   "fta": 3.4,
+   "tpm": 2.8,
+   "pts": 20.3,
+   "reb": 3.7,
+   "ast": 4.9,
+   "stl": 1.2,
    "blk": 0.4,
-   "to": 2.5,
-   "hashtagCatTotal": 3.7,
-   "fptsPerGame": 37.2
+   "to": 1.4,
+   "hashtagCatTotal": 3.89,
+   "fptsPerGame": 37.3
   },
   {
    "rank": 56,
@@ -843,7 +823,7 @@
    "fptsPerGame": 37
   },
   {
-   "rank": 45,
+   "rank": 44,
    "name": "Domantas Sabonis",
    "pos": "PF,C",
    "gp": 20,
@@ -859,7 +839,27 @@
    "stl": 0.6,
    "blk": 0.1,
    "to": 3.2,
-   "hashtagCatTotal": 3.94,
+   "hashtagCatTotal": 3.93,
+   "fptsPerGame": 36.9
+  },
+  {
+   "rank": 54,
+   "name": "Stephon Castle",
+   "pos": "PG,SG",
+   "gp": 23,
+   "mpg": 30.9,
+   "fgm": 6.3,
+   "fga": 14.3,
+   "ftm": 2.3,
+   "fta": 3,
+   "tpm": 2.5,
+   "pts": 17.5,
+   "reb": 5.7,
+   "ast": 6.5,
+   "stl": 1,
+   "blk": 0.4,
+   "to": 2.5,
+   "hashtagCatTotal": 3.42,
    "fptsPerGame": 36.9
   },
   {
@@ -903,7 +903,7 @@
    "fptsPerGame": 36.7
   },
   {
-   "rank": 50,
+   "rank": 49,
    "name": "Trae Young",
    "pos": "PG",
    "gp": 22,
@@ -939,7 +939,7 @@
    "stl": 1.3,
    "blk": 0.4,
    "to": 2.3,
-   "hashtagCatTotal": 2.25,
+   "hashtagCatTotal": 2.24,
    "fptsPerGame": 36.3
   },
   {
@@ -959,11 +959,11 @@
    "stl": 0.5,
    "blk": 2.2,
    "to": 1.4,
-   "hashtagCatTotal": 4.6,
+   "hashtagCatTotal": 4.61,
    "fptsPerGame": 36.2
   },
   {
-   "rank": 39,
+   "rank": 38,
    "name": "Ausar Thompson",
    "pos": "SG,SF,PF",
    "gp": 20,
@@ -1003,7 +1003,7 @@
    "fptsPerGame": 36.1
   },
   {
-   "rank": 46,
+   "rank": 45,
    "name": "Tyler Herro",
    "pos": "PG,SG",
    "gp": 21,
@@ -1039,11 +1039,11 @@
    "stl": 0.9,
    "blk": 0.3,
    "to": 3.3,
-   "hashtagCatTotal": 5.7,
+   "hashtagCatTotal": 5.69,
    "fptsPerGame": 35.9
   },
   {
-   "rank": 42,
+   "rank": 41,
    "name": "Ty Jerome",
    "pos": "PG,SG",
    "gp": 18,
@@ -1059,8 +1059,28 @@
    "stl": 1.1,
    "blk": 0.2,
    "to": 2.7,
-   "hashtagCatTotal": 4.09,
+   "hashtagCatTotal": 4.08,
    "fptsPerGame": 35.9
+  },
+  {
+   "rank": 61,
+   "name": "Dylan Harper",
+   "pos": "PG,SG,SF",
+   "gp": 19,
+   "mpg": 31.3,
+   "fgm": 7.8,
+   "fga": 14.7,
+   "ftm": 2.9,
+   "fta": 3.4,
+   "tpm": 1.2,
+   "pts": 19.6,
+   "reb": 5.1,
+   "ast": 4.5,
+   "stl": 0.8,
+   "blk": 0.1,
+   "to": 1.7,
+   "hashtagCatTotal": 3.17,
+   "fptsPerGame": 35.5
   },
   {
    "rank": 26,
@@ -1079,11 +1099,11 @@
    "stl": 0.5,
    "blk": 0.8,
    "to": 2.7,
-   "hashtagCatTotal": 5.43,
+   "hashtagCatTotal": 5.42,
    "fptsPerGame": 35.3
   },
   {
-   "rank": 41,
+   "rank": 40,
    "name": "Kyshawn George",
    "pos": "SG,SF,PF",
    "gp": 22,
@@ -1163,7 +1183,7 @@
    "fptsPerGame": 35
   },
   {
-   "rank": 40,
+   "rank": 39,
    "name": "Cedric Coward",
    "pos": "SG,SF",
    "gp": 22,
@@ -1183,27 +1203,7 @@
    "fptsPerGame": 34.8
   },
   {
-   "rank": 65,
-   "name": "Dylan Harper",
-   "pos": "PG,SG,SF",
-   "gp": 18,
-   "mpg": 31.1,
-   "fgm": 7.5,
-   "fga": 14.3,
-   "ftm": 2.9,
-   "fta": 3.4,
-   "tpm": 1.1,
-   "pts": 19,
-   "reb": 5.2,
-   "ast": 4.5,
-   "stl": 0.8,
-   "blk": 0.1,
-   "to": 1.7,
-   "hashtagCatTotal": 2.82,
-   "fptsPerGame": 34.7
-  },
-  {
-   "rank": 62,
+   "rank": 63,
    "name": "Julius Randle",
    "pos": "PF",
    "gp": 21,
@@ -1219,11 +1219,11 @@
    "stl": 1,
    "blk": 0.1,
    "to": 3.4,
-   "hashtagCatTotal": 2.99,
+   "hashtagCatTotal": 2.98,
    "fptsPerGame": 34.6
   },
   {
-   "rank": 64,
+   "rank": 65,
    "name": "Yaxel Lendeborg",
    "pos": "SF,PF",
    "gp": 21,
@@ -1259,7 +1259,7 @@
    "stl": 0.7,
    "blk": 3,
    "to": 1.7,
-   "hashtagCatTotal": 7.77,
+   "hashtagCatTotal": 7.79,
    "fptsPerGame": 34.4
   },
   {
@@ -1383,7 +1383,7 @@
    "fptsPerGame": 33.1
   },
   {
-   "rank": 77,
+   "rank": 76,
    "name": "Caleb Wilson",
    "pos": "PF",
    "gp": 10,
@@ -1399,7 +1399,7 @@
    "stl": 1.8,
    "blk": 0.9,
    "to": 2.7,
-   "hashtagCatTotal": 2.38,
+   "hashtagCatTotal": 2.39,
    "fptsPerGame": 32.9
   },
   {
@@ -1423,7 +1423,7 @@
    "fptsPerGame": 32.7
   },
   {
-   "rank": 52,
+   "rank": 51,
    "name": "Trey Murphy III",
    "pos": "SG,SF",
    "gp": 14,
@@ -1463,7 +1463,7 @@
    "fptsPerGame": 32.5
   },
   {
-   "rank": 96,
+   "rank": 95,
    "name": "Fred VanVleet",
    "pos": "PG",
    "gp": 18,
@@ -1483,7 +1483,7 @@
    "fptsPerGame": 32.3
   },
   {
-   "rank": 93,
+   "rank": 92,
    "name": "Anthony Black",
    "pos": "PG,SG,SF",
    "gp": 16,
@@ -1523,7 +1523,7 @@
    "fptsPerGame": 32.1
   },
   {
-   "rank": 76,
+   "rank": 77,
    "name": "Darius Garland",
    "pos": "PG",
    "gp": 21,
@@ -1543,7 +1543,7 @@
    "fptsPerGame": 32
   },
   {
-   "rank": 120,
+   "rank": 123,
    "name": "Josh Giddey",
    "pos": "PG,SG",
    "gp": 20,
@@ -1579,7 +1579,7 @@
    "stl": 1,
    "blk": 0.4,
    "to": 2.5,
-   "hashtagCatTotal": 3.32,
+   "hashtagCatTotal": 3.31,
    "fptsPerGame": 31.7
   },
   {
@@ -1619,7 +1619,7 @@
    "stl": 1.1,
    "blk": 0.4,
    "to": 1.7,
-   "hashtagCatTotal": 1.35,
+   "hashtagCatTotal": 1.34,
    "fptsPerGame": 31.6
   },
   {
@@ -1643,7 +1643,7 @@
    "fptsPerGame": 31.6
   },
   {
-   "rank": 53,
+   "rank": 52,
    "name": "Jalen Duren",
    "pos": "C",
    "gp": 2,
@@ -1659,11 +1659,11 @@
    "stl": 1,
    "blk": 1,
    "to": 1,
-   "hashtagCatTotal": 3.46,
+   "hashtagCatTotal": 3.45,
    "fptsPerGame": 31.5
   },
   {
-   "rank": 61,
+   "rank": 62,
    "name": "Jabari Smith Jr.",
    "pos": "PF,C",
    "gp": 22,
@@ -1703,7 +1703,7 @@
    "fptsPerGame": 31.5
   },
   {
-   "rank": 104,
+   "rank": 103,
    "name": "Jeremiah Fears",
    "pos": "PG,SG",
    "gp": 23,
@@ -1759,11 +1759,11 @@
    "stl": 1.1,
    "blk": 0.9,
    "to": 2,
-   "hashtagCatTotal": 1.37,
+   "hashtagCatTotal": 1.38,
    "fptsPerGame": 31.2
   },
   {
-   "rank": 63,
+   "rank": 64,
    "name": "Damian Lillard",
    "pos": "PG",
    "gp": 18,
@@ -1779,7 +1779,7 @@
    "stl": 0.7,
    "blk": 0.2,
    "to": 2.1,
-   "hashtagCatTotal": 2.93,
+   "hashtagCatTotal": 2.92,
    "fptsPerGame": 31.1
   },
   {
@@ -1803,7 +1803,7 @@
    "fptsPerGame": 31.1
   },
   {
-   "rank": 54,
+   "rank": 53,
    "name": "Moussa Diabaté",
    "pos": "C",
    "gp": 17,
@@ -1823,7 +1823,7 @@
    "fptsPerGame": 30.9
   },
   {
-   "rank": 51,
+   "rank": 50,
    "name": "OG Anunoby",
    "pos": "SF,PF",
    "gp": 18,
@@ -1839,7 +1839,7 @@
    "stl": 1.4,
    "blk": 1,
    "to": 1.8,
-   "hashtagCatTotal": 3.55,
+   "hashtagCatTotal": 3.56,
    "fptsPerGame": 30.8
   },
   {
@@ -1879,7 +1879,7 @@
    "stl": 1.6,
    "blk": 0.6,
    "to": 2.3,
-   "hashtagCatTotal": 2.61,
+   "hashtagCatTotal": 2.62,
    "fptsPerGame": 30.2
   },
   {
@@ -1903,7 +1903,7 @@
    "fptsPerGame": 30.2
   },
   {
-   "rank": 126,
+   "rank": 128,
    "name": "Jusuf Nurkic",
    "pos": "C",
    "gp": 4,
@@ -1939,7 +1939,7 @@
    "stl": 1.1,
    "blk": 0.3,
    "to": 2.2,
-   "hashtagCatTotal": -0.69,
+   "hashtagCatTotal": -0.68,
    "fptsPerGame": 29.8
   },
   {
@@ -1963,7 +1963,7 @@
    "fptsPerGame": 29.6
   },
   {
-   "rank": 131,
+   "rank": 133,
    "name": "Norman Powell",
    "pos": "SG,SF",
    "gp": 13,
@@ -2043,7 +2043,7 @@
    "fptsPerGame": 29.3
   },
   {
-   "rank": 103,
+   "rank": 104,
    "name": "Ja Morant",
    "pos": "PG",
    "gp": 7,
@@ -2083,27 +2083,7 @@
    "fptsPerGame": 28.9
   },
   {
-   "rank": 92,
-   "name": "Devin Vassell",
-   "pos": "SG,SF",
-   "gp": 21,
-   "mpg": 30.8,
-   "fgm": 4,
-   "fga": 10,
-   "ftm": 2,
-   "fta": 2.2,
-   "tpm": 1.8,
-   "pts": 11.9,
-   "reb": 3.9,
-   "ast": 3.1,
-   "stl": 1.7,
-   "blk": 0.5,
-   "to": 0.8,
-   "hashtagCatTotal": 1.77,
-   "fptsPerGame": 28.8
-  },
-  {
-   "rank": 108,
+   "rank": 109,
    "name": "Derrick White",
    "pos": "PG,SG",
    "gp": 21,
@@ -2119,7 +2099,7 @@
    "stl": 1.1,
    "blk": 0.6,
    "to": 1.7,
-   "hashtagCatTotal": 1.08,
+   "hashtagCatTotal": 1.09,
    "fptsPerGame": 28.7
   },
   {
@@ -2139,7 +2119,27 @@
    "stl": 1.1,
    "blk": 1,
    "to": 2,
-   "hashtagCatTotal": 1.78,
+   "hashtagCatTotal": 1.79,
+   "fptsPerGame": 28.6
+  },
+  {
+   "rank": 96,
+   "name": "Devin Vassell",
+   "pos": "SG,SF",
+   "gp": 22,
+   "mpg": 30.9,
+   "fgm": 4,
+   "fga": 9.9,
+   "ftm": 1.9,
+   "fta": 2.1,
+   "tpm": 1.8,
+   "pts": 11.7,
+   "reb": 3.8,
+   "ast": 3,
+   "stl": 1.7,
+   "blk": 0.5,
+   "to": 0.7,
+   "hashtagCatTotal": 1.55,
    "fptsPerGame": 28.6
   },
   {
@@ -2159,11 +2159,31 @@
    "stl": 0.9,
    "blk": 0.6,
    "to": 2.6,
-   "hashtagCatTotal": -0.15,
+   "hashtagCatTotal": -0.14,
    "fptsPerGame": 28.5
   },
   {
-   "rank": 109,
+   "rank": 112,
+   "name": "De'Aaron Fox",
+   "pos": "PG",
+   "gp": 21,
+   "mpg": 29.6,
+   "fgm": 4.3,
+   "fga": 9.2,
+   "ftm": 3.3,
+   "fta": 4,
+   "tpm": 0.8,
+   "pts": 12.7,
+   "reb": 4,
+   "ast": 5.7,
+   "stl": 1,
+   "blk": 0.4,
+   "to": 2.5,
+   "hashtagCatTotal": 0.97,
+   "fptsPerGame": 28.2
+  },
+  {
+   "rank": 110,
    "name": "Isaiah Hartenstein",
    "pos": "C",
    "gp": 22,
@@ -2179,11 +2199,11 @@
    "stl": 1,
    "blk": 0.4,
    "to": 1.8,
-   "hashtagCatTotal": 1,
+   "hashtagCatTotal": 0.99,
    "fptsPerGame": 28.1
   },
   {
-   "rank": 94,
+   "rank": 93,
    "name": "Isaiah Joe",
    "pos": "SG,SF",
    "gp": 11,
@@ -2223,7 +2243,7 @@
    "fptsPerGame": 28
   },
   {
-   "rank": 110,
+   "rank": 111,
    "name": "CJ McCollum",
    "pos": "PG,SG",
    "gp": 14,
@@ -2239,11 +2259,31 @@
    "stl": 1.1,
    "blk": 0.5,
    "to": 1.9,
-   "hashtagCatTotal": 0.97,
+   "hashtagCatTotal": 0.98,
    "fptsPerGame": 27.8
   },
   {
-   "rank": 95,
+   "rank": 107,
+   "name": "Daniel Gafford",
+   "pos": "C",
+   "gp": 22,
+   "mpg": 23.1,
+   "fgm": 3.8,
+   "fga": 5.7,
+   "ftm": 1.6,
+   "fta": 2.5,
+   "tpm": 0.2,
+   "pts": 9.5,
+   "reb": 5.7,
+   "ast": 2.1,
+   "stl": 0.9,
+   "blk": 1.5,
+   "to": 1.3,
+   "hashtagCatTotal": 1.18,
+   "fptsPerGame": 27.6
+  },
+  {
+   "rank": 94,
    "name": "Duncan Robinson",
    "pos": "SG,SF",
    "gp": 14,
@@ -2283,26 +2323,6 @@
    "fptsPerGame": 27.4
   },
   {
-   "rank": 111,
-   "name": "De'Aaron Fox",
-   "pos": "PG",
-   "gp": 20,
-   "mpg": 29.3,
-   "fgm": 4.2,
-   "fga": 9.1,
-   "ftm": 3.2,
-   "fta": 3.8,
-   "tpm": 0.8,
-   "pts": 12.4,
-   "reb": 3.8,
-   "ast": 5.4,
-   "stl": 1,
-   "blk": 0.5,
-   "to": 2.6,
-   "hashtagCatTotal": 0.88,
-   "fptsPerGame": 27.3
-  },
-  {
    "rank": 138,
    "name": "Saddiq Bey",
    "pos": "SF,PF",
@@ -2323,7 +2343,7 @@
    "fptsPerGame": 27.3
   },
   {
-   "rank": 155,
+   "rank": 154,
    "name": "Jonathan Kuminga",
    "pos": "SF,PF",
    "gp": 22,
@@ -2339,7 +2359,7 @@
    "stl": 1,
    "blk": 0.7,
    "to": 1.9,
-   "hashtagCatTotal": -0.72,
+   "hashtagCatTotal": -0.71,
    "fptsPerGame": 27.3
   },
   {
@@ -2359,7 +2379,7 @@
    "stl": 0.8,
    "blk": 1.3,
    "to": 0.5,
-   "hashtagCatTotal": 1.84,
+   "hashtagCatTotal": 1.83,
    "fptsPerGame": 27.2
   },
   {
@@ -2379,11 +2399,31 @@
    "stl": 0.5,
    "blk": 0.8,
    "to": 2,
-   "hashtagCatTotal": 1.91,
+   "hashtagCatTotal": 1.9,
    "fptsPerGame": 26.7
   },
   {
-   "rank": 130,
+   "rank": 122,
+   "name": "P.J. Washington",
+   "pos": "PF,C",
+   "gp": 20,
+   "mpg": 30.8,
+   "fgm": 4.8,
+   "fga": 11.2,
+   "ftm": 2.1,
+   "fta": 2.9,
+   "tpm": 2.3,
+   "pts": 14,
+   "reb": 6.8,
+   "ast": 1.3,
+   "stl": 0.7,
+   "blk": 0.9,
+   "to": 1.5,
+   "hashtagCatTotal": 0.47,
+   "fptsPerGame": 26.7
+  },
+  {
+   "rank": 132,
    "name": "Daniss Jenkins",
    "pos": "PG,SG",
    "gp": 21,
@@ -2419,7 +2459,7 @@
    "stl": 1,
    "blk": 0.7,
    "to": 1.3,
-   "hashtagCatTotal": -0.98,
+   "hashtagCatTotal": -0.97,
    "fptsPerGame": 26.6
   },
   {
@@ -2443,7 +2483,7 @@
    "fptsPerGame": 26.5
   },
   {
-   "rank": 107,
+   "rank": 108,
    "name": "Kel'el Ware",
    "pos": "C",
    "gp": 23,
@@ -2463,7 +2503,7 @@
    "fptsPerGame": 26.4
   },
   {
-   "rank": 114,
+   "rank": 115,
    "name": "Coby White",
    "pos": "PG,SG",
    "gp": 13,
@@ -2483,7 +2523,7 @@
    "fptsPerGame": 26.4
   },
   {
-   "rank": 135,
+   "rank": 136,
    "name": "Aday Mara",
    "pos": "C",
    "gp": 17,
@@ -2499,11 +2539,11 @@
    "stl": 0.1,
    "blk": 1.7,
    "to": 1.6,
-   "hashtagCatTotal": 0.08,
+   "hashtagCatTotal": 0.09,
    "fptsPerGame": 26.2
   },
   {
-   "rank": 116,
+   "rank": 117,
    "name": "Alexandre Sarr",
    "pos": "C",
    "gp": 21,
@@ -2539,11 +2579,11 @@
    "stl": 0.5,
    "blk": 2.3,
    "to": 2.1,
-   "hashtagCatTotal": 2.39,
+   "hashtagCatTotal": 2.41,
    "fptsPerGame": 26
   },
   {
-   "rank": 112,
+   "rank": 113,
    "name": "Derik Queen",
    "pos": "PF,C",
    "gp": 23,
@@ -2579,11 +2619,11 @@
    "stl": 1.4,
    "blk": 0.3,
    "to": 1.6,
-   "hashtagCatTotal": -0.8,
+   "hashtagCatTotal": -0.79,
    "fptsPerGame": 26
   },
   {
-   "rank": 127,
+   "rank": 129,
    "name": "Jakob Poeltl",
    "pos": "C",
    "gp": 19,
@@ -2603,27 +2643,7 @@
    "fptsPerGame": 25.9
   },
   {
-   "rank": 136,
-   "name": "P.J. Washington",
-   "pos": "PF,C",
-   "gp": 19,
-   "mpg": 30.3,
-   "fgm": 4.7,
-   "fga": 11.1,
-   "ftm": 2.2,
-   "fta": 3,
-   "tpm": 2.2,
-   "pts": 13.7,
-   "reb": 6.7,
-   "ast": 1.2,
-   "stl": 0.7,
-   "blk": 0.9,
-   "to": 1.5,
-   "hashtagCatTotal": 0.04,
-   "fptsPerGame": 25.9
-  },
-  {
-   "rank": 117,
+   "rank": 118,
    "name": "Tristan da Silva",
    "pos": "SF,PF",
    "gp": 18,
@@ -2639,11 +2659,11 @@
    "stl": 0.4,
    "blk": 0.3,
    "to": 1.1,
-   "hashtagCatTotal": 0.56,
+   "hashtagCatTotal": 0.55,
    "fptsPerGame": 25.7
   },
   {
-   "rank": 118,
+   "rank": 119,
    "name": "Klay Thompson",
    "pos": "SG,SF",
    "gp": 20,
@@ -2679,7 +2699,7 @@
    "stl": 0.7,
    "blk": 1.7,
    "to": 1.7,
-   "hashtagCatTotal": -0.51,
+   "hashtagCatTotal": -0.5,
    "fptsPerGame": 25.6
   },
   {
@@ -2723,7 +2743,7 @@
    "fptsPerGame": 25.5
   },
   {
-   "rank": 121,
+   "rank": 124,
    "name": "Jaren Jackson Jr.",
    "pos": "PF,C",
    "gp": 4,
@@ -2741,26 +2761,6 @@
    "to": 3,
    "hashtagCatTotal": 0.42,
    "fptsPerGame": 25.5
-  },
-  {
-   "rank": 124,
-   "name": "Daniel Gafford",
-   "pos": "C",
-   "gp": 21,
-   "mpg": 22.6,
-   "fgm": 3.4,
-   "fga": 5.1,
-   "ftm": 1.4,
-   "fta": 2.3,
-   "tpm": 0.1,
-   "pts": 8.4,
-   "reb": 5.4,
-   "ast": 2,
-   "stl": 0.8,
-   "blk": 1.5,
-   "to": 1.3,
-   "hashtagCatTotal": 0.39,
-   "fptsPerGame": 25.3
   },
   {
    "rank": 145,
@@ -2783,7 +2783,7 @@
    "fptsPerGame": 25.3
   },
   {
-   "rank": 113,
+   "rank": 114,
    "name": "Toumani Camara",
    "pos": "SF,PF",
    "gp": 22,
@@ -2803,7 +2803,7 @@
    "fptsPerGame": 24.9
   },
   {
-   "rank": 115,
+   "rank": 116,
    "name": "Kris Dunn",
    "pos": "PG,SG",
    "gp": 21,
@@ -2823,7 +2823,7 @@
    "fptsPerGame": 24.9
   },
   {
-   "rank": 129,
+   "rank": 131,
    "name": "Kelly Oubre Jr.",
    "pos": "SF,PF",
    "gp": 20,
@@ -2843,7 +2843,7 @@
    "fptsPerGame": 24.9
   },
   {
-   "rank": 196,
+   "rank": 195,
    "name": "Kyle Kuzma",
    "pos": "SF,PF",
    "gp": 21,
@@ -2883,7 +2883,27 @@
    "fptsPerGame": 24.8
   },
   {
-   "rank": 125,
+   "rank": 120,
+   "name": "Julian Champagnie",
+   "pos": "SF,PF",
+   "gp": 24,
+   "mpg": 27.4,
+   "fgm": 3.7,
+   "fga": 8.3,
+   "ftm": 0.8,
+   "fta": 1.1,
+   "tpm": 2.8,
+   "pts": 11,
+   "reb": 4.5,
+   "ast": 1.7,
+   "stl": 0.8,
+   "blk": 0.7,
+   "to": 0.9,
+   "hashtagCatTotal": 0.54,
+   "fptsPerGame": 24.7
+  },
+  {
+   "rank": 127,
    "name": "Jaxson Hayes",
    "pos": "C",
    "gp": 19,
@@ -2943,26 +2963,6 @@
    "fptsPerGame": 24.6
   },
   {
-   "rank": 132,
-   "name": "Julian Champagnie",
-   "pos": "SF,PF",
-   "gp": 23,
-   "mpg": 27.7,
-   "fgm": 3.8,
-   "fga": 8.4,
-   "ftm": 0.9,
-   "fta": 1.1,
-   "tpm": 2.8,
-   "pts": 11.2,
-   "reb": 4.6,
-   "ast": 1.7,
-   "stl": 0.7,
-   "blk": 0.6,
-   "to": 0.9,
-   "hashtagCatTotal": 0.21,
-   "fptsPerGame": 24.4
-  },
-  {
    "rank": 174,
    "name": "Ryan Rollins",
    "pos": "PG,SG",
@@ -2979,11 +2979,11 @@
    "stl": 1,
    "blk": 0.3,
    "to": 2.3,
-   "hashtagCatTotal": -1.33,
+   "hashtagCatTotal": -1.32,
    "fptsPerGame": 24.3
   },
   {
-   "rank": 119,
+   "rank": 121,
    "name": "Tari Eason",
    "pos": "SG,SF,PF",
    "gp": 22,
@@ -3063,7 +3063,7 @@
    "fptsPerGame": 24.2
   },
   {
-   "rank": 167,
+   "rank": 168,
    "name": "Payton Pritchard",
    "pos": "PG",
    "gp": 22,
@@ -3079,11 +3079,11 @@
    "stl": 0.6,
    "blk": 0.1,
    "to": 1.4,
-   "hashtagCatTotal": -1.19,
+   "hashtagCatTotal": -1.2,
    "fptsPerGame": 24.2
   },
   {
-   "rank": 187,
+   "rank": 188,
    "name": "Dillon Brooks",
    "pos": "SF,PF",
    "gp": 21,
@@ -3103,7 +3103,7 @@
    "fptsPerGame": 24.2
   },
   {
-   "rank": 122,
+   "rank": 125,
    "name": "De'Anthony Melton",
    "pos": "PG,SG",
    "gp": 21,
@@ -3123,7 +3123,7 @@
    "fptsPerGame": 24.1
   },
   {
-   "rank": 128,
+   "rank": 130,
    "name": "Mo Bamba",
    "pos": "C",
    "gp": 16,
@@ -3163,7 +3163,7 @@
    "fptsPerGame": 24
   },
   {
-   "rank": 168,
+   "rank": 167,
    "name": "Rudy Gobert",
    "pos": "C",
    "gp": 21,
@@ -3183,7 +3183,7 @@
    "fptsPerGame": 24
   },
   {
-   "rank": 123,
+   "rank": 126,
    "name": "Collin Murray-Boyles",
    "pos": "PF,C",
    "gp": 18,
@@ -3199,7 +3199,7 @@
    "stl": 1.4,
    "blk": 1.1,
    "to": 1.8,
-   "hashtagCatTotal": 0.4,
+   "hashtagCatTotal": 0.41,
    "fptsPerGame": 23.9
   },
   {
@@ -3239,7 +3239,7 @@
    "stl": 0.9,
    "blk": 0.2,
    "to": 1.4,
-   "hashtagCatTotal": -1.46,
+   "hashtagCatTotal": -1.47,
    "fptsPerGame": 23.6
   },
   {
@@ -3259,7 +3259,7 @@
    "stl": 2.2,
    "blk": 1,
    "to": 1,
-   "hashtagCatTotal": 1.3,
+   "hashtagCatTotal": 1.31,
    "fptsPerGame": 23.3
   },
   {
@@ -3283,7 +3283,7 @@
    "fptsPerGame": 23.3
   },
   {
-   "rank": 194,
+   "rank": 193,
    "name": "Jamal Shead",
    "pos": "PG",
    "gp": 21,
@@ -3301,26 +3301,6 @@
    "to": 1.8,
    "hashtagCatTotal": -1.92,
    "fptsPerGame": 23.3
-  },
-  {
-   "rank": 183,
-   "name": "Naji Marshall",
-   "pos": "SG,SF,PF",
-   "gp": 18,
-   "mpg": 24,
-   "fgm": 4,
-   "fga": 9.2,
-   "ftm": 1.6,
-   "fta": 2.2,
-   "tpm": 0.9,
-   "pts": 10.6,
-   "reb": 2.6,
-   "ast": 3.5,
-   "stl": 1.7,
-   "blk": 0.1,
-   "to": 1.7,
-   "hashtagCatTotal": -1.69,
-   "fptsPerGame": 23.1
   },
   {
    "rank": 159,
@@ -3359,7 +3339,7 @@
    "stl": 0.5,
    "blk": 0.5,
    "to": 0,
-   "hashtagCatTotal": -0.19,
+   "hashtagCatTotal": -0.2,
    "fptsPerGame": 22.9
   },
   {
@@ -3383,7 +3363,7 @@
    "fptsPerGame": 22.6
   },
   {
-   "rank": 192,
+   "rank": 191,
    "name": "Ja'Kobe Walter",
    "pos": "PG,SG",
    "gp": 21,
@@ -3423,7 +3403,7 @@
    "fptsPerGame": 22.5
   },
   {
-   "rank": 188,
+   "rank": 187,
    "name": "Jalen Suggs",
    "pos": "PG,SG",
    "gp": 12,
@@ -3439,11 +3419,11 @@
    "stl": 1.4,
    "blk": 0.3,
    "to": 3,
-   "hashtagCatTotal": -1.81,
+   "hashtagCatTotal": -1.8,
    "fptsPerGame": 22.4
   },
   {
-   "rank": 190,
+   "rank": 189,
    "name": "Terrence Shannon Jr.",
    "pos": "SG,SF",
    "gp": 20,
@@ -3499,11 +3479,11 @@
    "stl": 0.7,
    "blk": 0.2,
    "to": 1.2,
-   "hashtagCatTotal": -0.62,
+   "hashtagCatTotal": -0.63,
    "fptsPerGame": 22.2
   },
   {
-   "rank": 154,
+   "rank": 155,
    "name": "Quenton Jackson",
    "pos": "PG,SG",
    "gp": 21,
@@ -3519,11 +3499,11 @@
    "stl": 1.5,
    "blk": 0.2,
    "to": 1.2,
-   "hashtagCatTotal": -0.71,
+   "hashtagCatTotal": -0.72,
    "fptsPerGame": 22.2
   },
   {
-   "rank": 198,
+   "rank": 197,
    "name": "Precious Achiuwa",
    "pos": "PF,C",
    "gp": 18,
@@ -3599,7 +3579,27 @@
    "stl": 1,
    "blk": 0.6,
    "to": 1.4,
-   "hashtagCatTotal": -1.3,
+   "hashtagCatTotal": -1.29,
+   "fptsPerGame": 21.9
+  },
+  {
+   "rank": 198,
+   "name": "Naji Marshall",
+   "pos": "SG,SF,PF",
+   "gp": 19,
+   "mpg": 23,
+   "fgm": 3.8,
+   "fga": 8.7,
+   "ftm": 1.5,
+   "fta": 2.1,
+   "tpm": 0.9,
+   "pts": 10,
+   "reb": 2.5,
+   "ast": 3.3,
+   "stl": 1.6,
+   "blk": 0.1,
+   "to": 1.6,
+   "hashtagCatTotal": -2.15,
    "fptsPerGame": 21.9
   },
   {
@@ -3643,7 +3643,7 @@
    "fptsPerGame": 21.8
   },
   {
-   "rank": 134,
+   "rank": 135,
    "name": "Robert Williams III",
    "pos": "C",
    "gp": 16,
@@ -3699,7 +3699,7 @@
    "stl": 0.7,
    "blk": 0.2,
    "to": 1.2,
-   "hashtagCatTotal": -0.02,
+   "hashtagCatTotal": -0.03,
    "fptsPerGame": 21.6
   },
   {
@@ -3719,11 +3719,11 @@
    "stl": 0.9,
    "blk": 0.8,
    "to": 2.4,
-   "hashtagCatTotal": -1.19,
+   "hashtagCatTotal": -1.18,
    "fptsPerGame": 21.4
   },
   {
-   "rank": 133,
+   "rank": 134,
    "name": "Zach Edey",
    "pos": "C",
    "gp": 17,
@@ -3743,23 +3743,23 @@
    "fptsPerGame": 21.3
   },
   {
-   "rank": 189,
+   "rank": 184,
    "name": "Zaccharie Risacher",
    "pos": "SF,PF",
-   "gp": 21,
-   "mpg": 24.1,
-   "fgm": 3.6,
-   "fga": 7.9,
-   "ftm": 0.6,
+   "gp": 22,
+   "mpg": 24,
+   "fgm": 3.5,
+   "fga": 7.8,
+   "ftm": 0.7,
    "fta": 1.1,
-   "tpm": 1,
-   "pts": 8.7,
+   "tpm": 0.9,
+   "pts": 8.6,
    "reb": 4.8,
-   "ast": 1.1,
+   "ast": 1.2,
    "stl": 1,
    "blk": 0.9,
    "to": 1,
-   "hashtagCatTotal": -1.83,
+   "hashtagCatTotal": -1.73,
    "fptsPerGame": 21.1
   },
   {
@@ -3863,7 +3863,7 @@
    "fptsPerGame": 20.1
   },
   {
-   "rank": 193,
+   "rank": 192,
    "name": "Reed Sheppard",
    "pos": "PG,SG",
    "gp": 19,
@@ -3883,7 +3883,7 @@
    "fptsPerGame": 20.1
   },
   {
-   "rank": 184,
+   "rank": 183,
    "name": "Brice Sensabaugh",
    "pos": "SG,SF,PF",
    "gp": 23,
@@ -3899,7 +3899,7 @@
    "stl": 0.6,
    "blk": 0.3,
    "to": 1.5,
-   "hashtagCatTotal": -1.71,
+   "hashtagCatTotal": -1.72,
    "fptsPerGame": 19.9
   },
   {
@@ -3923,7 +3923,7 @@
    "fptsPerGame": 19.8
   },
   {
-   "rank": 191,
+   "rank": 190,
    "name": "Landry Shamet",
    "pos": "SG,SF",
    "gp": 22,
@@ -3943,7 +3943,7 @@
    "fptsPerGame": 19.8
   },
   {
-   "rank": 197,
+   "rank": 196,
    "name": "Sandro Mamukelashvili",
    "pos": "PF,C",
    "gp": 22,
@@ -3963,7 +3963,7 @@
    "fptsPerGame": 19.6
   },
   {
-   "rank": 195,
+   "rank": 194,
    "name": "Jerami Grant",
    "pos": "SF,PF",
    "gp": 15,
@@ -3999,7 +3999,7 @@
    "stl": 1.1,
    "blk": 0.6,
    "to": 1,
-   "hashtagCatTotal": -2.21,
+   "hashtagCatTotal": -2.2,
    "fptsPerGame": 19.4
   },
   {
@@ -4039,7 +4039,7 @@
    "stl": 0.2,
    "blk": 0.9,
    "to": 1.1,
-   "hashtagCatTotal": -1.24,
+   "hashtagCatTotal": -1.25,
    "fptsPerGame": 19.2
   },
   {
