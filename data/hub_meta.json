@@ -1,10 +1,10 @@
 {
- "followUpAt": "2026-12-05T06:00:00Z",
- "generatedAt": "2026-12-05T05:28:04.108510+00:00",
- "updatedLabel": "Sat Dec 5, 2026, 06:28 CET",
- "alert": "UNFINISHED: SAS at DAL not final at 06:28 CET (estimated end 06:30 CET), so Fri 4's scores may be incomplete. Rerun after that.",
+ "followUpAt": null,
+ "generatedAt": "2026-12-05T05:38:08.234374+00:00",
+ "updatedLabel": "Sat Dec 5, 2026, 06:38 CET",
+ "alert": null,
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 846 - 869. Projected final: Claude 1075-1199, Hashtag 1062-1189, ESPN 1057-1192. Win chance 3%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 846 - 869. Projected final: Claude 1067-1191, Hashtag 1062-1189, ESPN 1057-1192. Win chance 1%.",
  "week": 7,
  "adds": "Adds: 3 of 5 used this week (2 left; limit = 5/7 per game day, 7 game days)."
 }
