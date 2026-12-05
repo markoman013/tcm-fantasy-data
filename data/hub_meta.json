@@ -1,8 +1,8 @@
 {
- "followUpAt": null,
- "generatedAt": "2026-12-04T23:55:18.611534+00:00",
- "updatedLabel": "Sat Dec 5, 2026, 00:55 CET",
- "alert": null,
+ "followUpAt": "2026-12-05T06:00:00Z",
+ "generatedAt": "2026-12-05T00:05:22.439662+00:00",
+ "updatedLabel": "Sat Dec 5, 2026, 01:05 CET",
+ "alert": "UNFINISHED: PHI at ATL, SAS at DAL not final at 01:05 CET (estimated end 06:30 CET), so Fri 4's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
  "summary": "Week 7 vs Konik City Warriors: TCM 786 - 814. Projected final: Claude 1060-1171, Hashtag 1048-1163, ESPN 1042-1175. Win chance 4%.",
  "week": 7,
