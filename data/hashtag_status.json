@@ -1,11 +1,11 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-06T01:27:51.117Z",
+ "fetchedAt": "2026-12-06T07:20:42.055Z",
  "getStatus": 200,
- "getLen": 852033,
+ "getLen": 849232,
  "finalUrl": "https://hashtagbasketball.com/import-v4/fantasy-basketball-points-league-projections",
  "postStatus": 200,
- "postLen": 2147218,
+ "postLen": 2144377,
  "players": 457,
  "problems": []
 }
