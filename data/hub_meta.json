@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-06T06:30:00Z",
- "generatedAt": "2026-12-06T03:58:57.382889+00:00",
- "updatedLabel": "Sun Dec 6, 2026, 04:58 CET",
- "alert": "UNFINISHED: MEM at POR not final at 04:58 CET (estimated end 07:00 CET), so Sat 5's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-06T04:09:02.102169+00:00",
+ "updatedLabel": "Sun Dec 6, 2026, 05:09 CET",
+ "alert": "UNFINISHED: MEM at POR not final at 05:09 CET (estimated end 07:00 CET), so Sat 5's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 893 - 868. Projected final: Claude 1072-1163, Hashtag 1066-1159, ESPN 1059-1167. Win chance 5%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 893 - 869. Projected final: Claude 1072-1164, Hashtag 1066-1160, ESPN 1059-1168. Win chance 4%.",
  "week": 7,
  "adds": "Adds: 3 of 5 used this week (2 left; limit = 5/7 per game day, 7 game days)."
 }
