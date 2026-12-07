@@ -1,10 +1,10 @@
 {
- "followUpAt": "2026-12-07T05:30:00Z",
- "generatedAt": "2026-12-07T04:53:17.100273+00:00",
- "updatedLabel": "Mon Dec 7, 2026, 05:53 CET",
- "alert": "UNFINISHED: SAC at DEN not final at 05:53 CET (estimated end 06:00 CET), so Sun 6's scores may be incomplete. Rerun after that.",
+ "followUpAt": null,
+ "generatedAt": "2026-12-07T05:03:21.736682+00:00",
+ "updatedLabel": "Mon Dec 7, 2026, 06:03 CET",
+ "alert": null,
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 1110 - 1255. Projected final: Claude 1118-1263, Hashtag 1110-1255, ESPN 1110-1255. Win chance 0%.",
- "week": 7,
- "adds": "Adds: 4 of 5 used this week (1 left; limit = 5/7 per game day, 7 game days)."
+ "summary": "Week 8 vs Ball Must Flow: TCM 0 - 0. Projected final: Claude 857-955, Hashtag 861-958, ESPN 822-935. Win chance 12%.",
+ "week": 8,
+ "adds": "Adds: 0 of 3 used this week (3 left; limit = 5/7 per game day, 5 game days)."
 }
