@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-07T05:30:00Z",
- "generatedAt": "2026-12-07T02:11:57.750407+00:00",
- "updatedLabel": "Mon Dec 7, 2026, 03:11 CET",
- "alert": "UNFINISHED: LAC at MIN, LAL at OKC, SAC at DEN not final at 03:11 CET (estimated end 06:00 CET), so Sun 6's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-07T02:22:02.554046+00:00",
+ "updatedLabel": "Mon Dec 7, 2026, 03:22 CET",
+ "alert": "UNFINISHED: LAC at MIN, LAL at OKC, SAC at DEN not final at 03:22 CET (estimated end 06:00 CET), so Sun 6's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 7 vs Konik City Warriors: TCM 1061 - 1245. Projected final: Claude 1069-1253, Hashtag 1061-1245, ESPN 1061-1245. Win chance 0%.",
+ "summary": "Week 7 vs Konik City Warriors: TCM 1085 - 1252. Projected final: Claude 1093-1260, Hashtag 1085-1252, ESPN 1085-1252. Win chance 0%.",
  "week": 7,
  "adds": "Adds: 4 of 5 used this week (1 left; limit = 5/7 per game day, 7 game days)."
 }
