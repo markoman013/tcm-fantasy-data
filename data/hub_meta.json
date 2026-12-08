@@ -1,10 +1,10 @@
 {
- "followUpAt": "2026-12-08T04:30:00Z",
- "generatedAt": "2026-12-08T03:56:12.369145+00:00",
- "updatedLabel": "Tue Dec 8, 2026, 04:56 CET",
- "alert": "UNFINISHED: BKN at CHI, GSW at NOP not final at 04:56 CET (estimated end 05:00 CET), so Mon 7's scores may be incomplete. Rerun after that.",
+ "followUpAt": null,
+ "generatedAt": "2026-12-08T04:06:17.412580+00:00",
+ "updatedLabel": "Tue Dec 8, 2026, 05:06 CET",
+ "alert": null,
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 192 - 109. Projected final: Claude 890-951, Hashtag 886-947, ESPN 849-923. Win chance 23%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 192 - 109. Projected final: Claude 881-942, Hashtag 886-947, ESPN 849-923. Win chance 20%.",
  "week": 8,
  "adds": "Adds: 1 of 3 used this week (2 left; limit = 5/7 per game day, 5 game days)."
 }
