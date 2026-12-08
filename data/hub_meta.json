@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-08T04:30:00Z",
- "generatedAt": "2026-12-08T02:45:38.125284+00:00",
- "updatedLabel": "Tue Dec 8, 2026, 03:45 CET",
- "alert": "UNFINISHED: MIA at IND, CHA at TOR, BKN at CHI, GSW at NOP not final at 03:45 CET (estimated end 05:00 CET), so Mon 7's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-08T02:55:43.072133+00:00",
+ "updatedLabel": "Tue Dec 8, 2026, 03:55 CET",
+ "alert": "UNFINISHED: MIA at IND, CHA at TOR, BKN at CHI, GSW at NOP not final at 03:55 CET (estimated end 05:00 CET), so Mon 7's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 177 - 107. Projected final: Claude 874-949, Hashtag 871-945, ESPN 834-921. Win chance 18%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 180 - 107. Projected final: Claude 877-949, Hashtag 874-945, ESPN 837-921. Win chance 19%.",
  "week": 8,
  "adds": "Adds: 1 of 3 used this week (2 left; limit = 5/7 per game day, 5 game days)."
 }
