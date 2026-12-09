@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-09T06:00:00Z",
- "generatedAt": "2026-12-09T01:48:13.775863+00:00",
- "updatedLabel": "Wed Dec 9, 2026, 02:48 CET",
- "alert": "UNFINISHED: BOS at ATL, SAS at MEM not final at 02:48 CET (estimated end 06:30 CET), so Tue 8's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-09T01:58:18.406541+00:00",
+ "updatedLabel": "Wed Dec 9, 2026, 02:58 CET",
+ "alert": "UNFINISHED: BOS at ATL, SAS at MEM not final at 02:58 CET (estimated end 06:30 CET), so Tue 8's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 192 - 147. Projected final: Claude 881-934, Hashtag 886-935, ESPN 849-913. Win chance 24%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 192 - 164. Projected final: Claude 881-951, Hashtag 886-952, ESPN 849-930. Win chance 18%.",
  "week": 8,
  "adds": "Adds: 1 of 3 used this week (2 left; limit = 5/7 per game day, 5 game days)."
 }
