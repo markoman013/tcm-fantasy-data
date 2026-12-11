@@ -1,10 +1,10 @@
 {
- "followUpAt": "2026-12-11T07:00:00Z",
- "generatedAt": "2026-12-11T06:28:18.168201+00:00",
- "updatedLabel": "Fri Dec 11, 2026, 07:28 CET",
- "alert": "UNFINISHED: HOU at LAC not final at 07:28 CET (estimated end 07:30 CET), so Thu 10's scores may be incomplete. Rerun after that.",
+ "followUpAt": null,
+ "generatedAt": "2026-12-11T06:38:23.247095+00:00",
+ "updatedLabel": "Fri Dec 11, 2026, 07:38 CET",
+ "alert": null,
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 589 - 540. Projected final: Claude 917-977, Hashtag 909-973, ESPN 887-964. Win chance 17%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 589 - 540. Projected final: Claude 909-969, Hashtag 909-973, ESPN 887-964. Win chance 12%.",
  "week": 8,
  "adds": "Adds: 1 of 3 used this week (2 left; limit = 5/7 per game day, 5 game days)."
 }
