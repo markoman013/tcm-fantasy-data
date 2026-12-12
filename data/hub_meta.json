@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-13T06:30:00Z",
- "generatedAt": "2026-12-12T23:12:35.530993+00:00",
- "updatedLabel": "Sun Dec 13, 2026, 00:12 CET",
- "alert": "UNFINISHED: MIL at MEM, CHA at WAS, ORL at PHI, GSW at CLE, NYK at MIA, MIN at PHX, DEN at UTA, ATL at POR not final at 00:12 CET (estimated end 07:00 CET), so Sat 12's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-12T23:22:40.721504+00:00",
+ "updatedLabel": "Sun Dec 13, 2026, 00:22 CET",
+ "alert": "UNFINISHED: MIL at MEM, CHA at WAS, ORL at PHI, GSW at CLE, NYK at MIA, MIN at PHX, DEN at UTA, ATL at POR not final at 00:22 CET (estimated end 07:00 CET), so Sat 12's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 608 - 565. Projected final: Claude 914-965, Hashtag 913-968, ESPN 891-972. Win chance 14%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 607 - 566. Projected final: Claude 913-966, Hashtag 912-969, ESPN 890-973. Win chance 13%.",
  "week": 8,
  "adds": "Adds: 3 of 3 used this week (0 left; limit = 5/7 per game day, 5 game days)."
 }
