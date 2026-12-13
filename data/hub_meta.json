@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-14T05:30:00Z",
- "generatedAt": "2026-12-13T22:46:07.463132+00:00",
- "updatedLabel": "Sun Dec 13, 2026, 23:46 CET",
- "alert": "UNFINISHED: BOS at BKN, TOR at OKC, DET at IND, HOU at CHI, LAC at SAS, NOP at SAC not final at 23:46 CET (estimated end 06:00 CET), so Sun 13's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-13T22:56:12.688590+00:00",
+ "updatedLabel": "Sun Dec 13, 2026, 23:56 CET",
+ "alert": "UNFINISHED: BOS at BKN, TOR at OKC, DET at IND, HOU at CHI, LAC at SAS, NOP at SAC not final at 23:56 CET (estimated end 06:00 CET), so Sun 13's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 796 - 912. Projected final: Claude 922-977, Hashtag 920-972, ESPN 905-976. Win chance 9%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 806 - 918. Projected final: Claude 932-983, Hashtag 930-978, ESPN 915-982. Win chance 10%.",
  "week": 8,
  "adds": "Adds: 4 of 3 used this week (-1 left; limit = 5/7 per game day, 5 game days)."
 }
