@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-14T05:30:00Z",
- "generatedAt": "2026-12-14T03:49:12.716069+00:00",
- "updatedLabel": "Mon Dec 14, 2026, 04:49 CET",
- "alert": "UNFINISHED: NOP at SAC not final at 04:49 CET (estimated end 06:00 CET), so Sun 13's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-14T03:59:17.913048+00:00",
+ "updatedLabel": "Mon Dec 14, 2026, 04:59 CET",
+ "alert": "UNFINISHED: NOP at SAC not final at 04:59 CET (estimated end 06:00 CET), so Sun 13's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 8 vs Ball Must Flow: TCM 946 - 968. Projected final: Claude 954-976, Hashtag 946-968, ESPN 946-968. Win chance 31%.",
+ "summary": "Week 8 vs Ball Must Flow: TCM 945 - 968. Projected final: Claude 953-976, Hashtag 945-968, ESPN 945-968. Win chance 30%.",
  "week": 8,
  "adds": "Adds: 4 of 3 used this week (-1 left; limit = 5/7 per game day, 5 game days)."
 }
