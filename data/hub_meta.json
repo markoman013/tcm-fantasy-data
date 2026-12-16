@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-16T07:30:00Z",
- "generatedAt": "2026-12-16T04:16:48.122712+00:00",
- "updatedLabel": "Wed Dec 16, 2026, 05:16 CET",
- "alert": "UNFINISHED: DEN at POR not final at 05:16 CET (estimated end 08:00 CET), so Tue 15's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-16T04:26:53.772596+00:00",
+ "updatedLabel": "Wed Dec 16, 2026, 05:26 CET",
+ "alert": "UNFINISHED: DEN at POR not final at 05:26 CET (estimated end 08:00 CET), so Tue 15's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 9 vs OG Historical: TCM 384 - 327. Projected final: Claude 1658-1479, Hashtag 1673-1483, ESPN 1598-1563. Win chance 92%.",
+ "summary": "Week 9 vs OG Historical: TCM 384 - 329. Projected final: Claude 1658-1481, Hashtag 1673-1485, ESPN 1598-1565. Win chance 92%.",
  "week": 9,
  "adds": "Adds: 1 of 5 used this week (4 left; limit = 5/7 per game day, 7 game days)."
 }
