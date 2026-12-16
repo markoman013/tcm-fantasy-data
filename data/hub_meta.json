@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-16T07:30:00Z",
- "generatedAt": "2026-12-16T02:35:30.496952+00:00",
- "updatedLabel": "Wed Dec 16, 2026, 03:35 CET",
- "alert": "UNFINISHED: SAS at CLE, DEN at POR not final at 03:35 CET (estimated end 08:00 CET), so Tue 15's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-16T02:45:35.628972+00:00",
+ "updatedLabel": "Wed Dec 16, 2026, 03:45 CET",
+ "alert": "UNFINISHED: SAS at CLE, DEN at POR not final at 03:45 CET (estimated end 08:00 CET), so Tue 15's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 9 vs OG Historical: TCM 384 - 302. Projected final: Claude 1658-1481, Hashtag 1673-1485, ESPN 1598-1562. Win chance 92%.",
+ "summary": "Week 9 vs OG Historical: TCM 384 - 305. Projected final: Claude 1658-1484, Hashtag 1673-1488, ESPN 1598-1565. Win chance 91%.",
  "week": 9,
  "adds": "Adds: 1 of 5 used this week (4 left; limit = 5/7 per game day, 7 game days)."
 }
