@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-17T06:00:00Z",
- "generatedAt": "2026-12-17T01:58:39.259635+00:00",
- "updatedLabel": "Thu Dec 17, 2026, 02:58 CET",
- "alert": "UNFINISHED: CLE at ORL, GSW at IND, LAC at CHA, PHX at DET, WAS at BOS, DAL at BKN, SAS at TOR, MIA at MEM, NYK at NOP, SAC at OKC, UTA at CHI, MIL at HOU, LAL at MIN not final at 02:58 CET (estimated end 06:30 CET), so Wed 16's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-17T02:08:43.915221+00:00",
+ "updatedLabel": "Thu Dec 17, 2026, 03:08 CET",
+ "alert": "UNFINISHED: CLE at ORL, GSW at IND, LAC at CHA, PHX at DET, WAS at BOS, DAL at BKN, SAS at TOR, MIA at MEM, NYK at NOP, SAC at OKC, UTA at CHI, MIL at HOU, LAL at MIN not final at 03:08 CET (estimated end 06:30 CET), so Wed 16's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 9 vs OG Historical: TCM 559 - 481. Projected final: Claude 1510-1319, Hashtag 1524-1325, ESPN 1478-1389. Win chance 97%.",
+ "summary": "Week 9 vs OG Historical: TCM 566 - 503. Projected final: Claude 1517-1341, Hashtag 1531-1347, ESPN 1485-1411. Win chance 95%.",
  "week": 9,
  "adds": "Adds: 1 of 5 used this week (4 left; limit = 5/7 per game day, 7 game days)."
 }
