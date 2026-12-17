@@ -1,8 +1,8 @@
 {
  "followUpAt": "2026-12-17T06:00:00Z",
- "generatedAt": "2026-12-17T05:10:31.283378+00:00",
- "updatedLabel": "Thu Dec 17, 2026, 06:10 CET",
- "alert": "UNFINISHED: LAL at MIN not final at 06:10 CET (estimated end 06:30 CET), so Wed 16's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-17T05:20:35.911979+00:00",
+ "updatedLabel": "Thu Dec 17, 2026, 06:20 CET",
+ "alert": "UNFINISHED: LAL at MIN not final at 06:20 CET (estimated end 06:30 CET), so Wed 16's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
  "summary": "Week 9 vs OG Historical: TCM 717 - 663. Projected final: Claude 1595-1458, Hashtag 1601-1460, ESPN 1554-1508. Win chance 89%.",
  "week": 9,
