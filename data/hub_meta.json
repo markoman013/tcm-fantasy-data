@@ -1,10 +1,10 @@
 {
  "followUpAt": "2026-12-18T05:30:00Z",
- "generatedAt": "2026-12-18T02:31:36.492851+00:00",
- "updatedLabel": "Fri Dec 18, 2026, 03:31 CET",
- "alert": "UNFINISHED: DAL at PHI, POR at IND, ATL at DEN not final at 03:31 CET (estimated end 06:00 CET), so Thu 17's scores may be incomplete. Rerun after that.",
+ "generatedAt": "2026-12-18T02:41:40.956968+00:00",
+ "updatedLabel": "Fri Dec 18, 2026, 03:41 CET",
+ "alert": "UNFINISHED: DAL at PHI, POR at IND, ATL at DEN not final at 03:41 CET (estimated end 06:00 CET), so Thu 17's scores may be incomplete. Rerun after that.",
  "dataAgeMinutes": 0,
- "summary": "Week 9 vs OG Historical: TCM 812 - 668. Projected final: Claude 1510-1486, Hashtag 1518-1498, ESPN 1499-1551. Win chance 49%.",
+ "summary": "Week 9 vs OG Historical: TCM 812 - 664. Projected final: Claude 1510-1482, Hashtag 1518-1494, ESPN 1499-1547. Win chance 51%.",
  "week": 9,
  "adds": "Adds: 2 of 5 used this week (3 left; limit = 5/7 per game day, 7 game days)."
 }
